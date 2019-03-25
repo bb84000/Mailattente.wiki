@@ -8,5 +8,4 @@ Simply install it and setup the POP3 accounts you want to monitor, and the inter
 
 MailAttente stays in tray and its icon tells you when and how many new mails are pending in your mailbox(es).
 
-![MailAttente](https://raw.githubusercontent.com/bb84000/Mailattente/master/images/mailattente_en.jpg)
-
+![MailAttente](https://github.com/bb84000/Mailattente/raw/master/images/mailattente_en.jpg?raw=true)
