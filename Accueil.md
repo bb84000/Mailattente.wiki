@@ -8,4 +8,4 @@ Installez simplement le programme et configurez les compts POP3 que vous voulez 
 
 MailAttente se palce dans la zone de notification et vous indisue quand et combien de nouveaux messages attendent dans votre (vos) boîtes à lettres électronique(s).
 
-![MailAttente](https://raw.githubusercontent.com/bb84000/Mailattente/master/images/mailattente_fr.jpg)
+![MailAttente](https://github.com/bb84000/Mailattente/raw/master/images/mailattente_fr.jpg?raw=true)
