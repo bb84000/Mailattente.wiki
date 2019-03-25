@@ -1,2 +1,2 @@
-Welcome to the Mailattente wiki!
+[Vers page d'accueil en Français](https://github.com/bb84000/Progman/wiki/Accueil)
 
